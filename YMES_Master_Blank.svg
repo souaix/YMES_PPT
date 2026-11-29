@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title description">
+  <title id="title">YMES Blank Presentation Master</title>
+  <desc id="description">A simple white 16:9 slide master with an open title area, Yakuyama YKYM wordmark, a four-color rule beneath the title and logo, and a light footer bar.</desc>
+
+  <rect width="1920" height="1080" fill="#FFFFFF" />
+
+  <!-- Title bar -->
+  <rect x="68" y="125" width="446" height="5" fill="#285071" />
+  <rect x="514" y="125" width="446" height="5" fill="#306862" />
+  <rect x="960" y="125" width="446" height="5" fill="#537B5F" />
+  <rect x="1406" y="125" width="446" height="5" fill="#6E5A47" />
+
+  <!-- Logo lockup in the title bar -->
+  <svg x="1550" y="22" width="300" height="88" viewBox="0 0 422 124" aria-label="Yakuyama YKYM logo">
+    <defs>
+      <path id="letter-y" d="M 0 0 H 19 L 42.5 23.5 Q 44 25 45.5 23.5 L 69 0 H 110.5 V 13.5 H 74.5 L 52.25 35.75 Q 51 37 51 39 V 70.5 L 49.5 72 H 37 V 39 Q 37 37 35.75 35.75 Z" />
+    </defs>
+    <g transform="translate(28.25 26)" fill="#537B5F">
+      <use href="#letter-y" fill="#285071" />
+      <path d="M 101 0 H 116 V 72 H 101 Z" fill="#306862" />
+      <path d="M 112 33 L 145 0 H 164 L 132 32 Q 130 34 132 36 L 155 59 H 220 V 72 H 146 L 112 38 Z" fill="#306862" />
+      <use href="#letter-y" x="174" />
+      <path d="M 277.5 0 H 295 L 320 25 Q 321.5 26.5 323 25 L 348 0 H 363.5 Q 365.5 0 365.5 2 V 72 H 351.5 V 16.5 L 323 45 Q 321.5 46.5 320 45 L 291.5 16.5 V 72 H 277.5 Z" fill="#6E5A47" />
+    </g>
+  </svg>
+
+  <!-- Open content area -->
+  <rect y="130" width="1920" height="909" fill="#FFFFFF" />
+
+  <!-- Footer bar -->
+  <rect y="1039" width="1920" height="1" fill="#DDE3E5" />
+  <rect y="1040" width="1920" height="40" fill="#F5F6F5" />
+</svg>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 124" role="img" aria-labelledby="title">
+  <title id="title">YKYM wordmark in winter lake logo colors</title>
+  <defs>
+    <path id="letter-y" d="M 0 0 H 19 L 42.5 23.5 Q 44 25 45.5 23.5 L 69 0 H 110.5 V 13.5 H 74.5 L 52.25 35.75 Q 51 37 51 39 V 70.5 L 49.5 72 H 37 V 39 Q 37 37 35.75 35.75 Z" />
+  </defs>
+  <g transform="translate(28.25 26)" fill="#537B5F">
+    <use href="#letter-y" fill="#285071" />
+    <path id="k-stem" d="M 101 0 H 116 V 72 H 101 Z" fill="#306862" />
+    <path id="k-arms" d="M 112 33 L 145 0 H 164 L 132 32 Q 130 34 132 36 L 155 59 H 220 V 72 H 146 L 112 38 Z" fill="#306862" />
+    <use href="#letter-y" x="174" />
+    <path id="letter-m" d="M 277.5 0 H 295 L 320 25 Q 321.5 26.5 323 25 L 348 0 H 363.5 Q 365.5 0 365.5 2 V 72 H 351.5 V 16.5 L 323 45 Q 321.5 46.5 320 45 L 291.5 16.5 V 72 H 277.5 Z" fill="#6E5A47" />
+  </g>
+</svg>
